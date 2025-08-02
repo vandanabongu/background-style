@@ -1,0 +1,40 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(242, 242, 234)#ffffff;
+}
+
+.container {
+    text-align: center;
+}
+
+.container h3 {
+    background-color: rgb(238, 255, 54);
+    color: rgb(90, 20, 220);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 5px;
+}
+.color {
+    font-weight: bold;
+    font-size: 20px;
+    color: aquamarine;
+}
+ .btn {
+    font-weight: bold;
+    background-color: transparent;
+    padding: 7px;
+    border-radius: 5px;
+    background-color:aquamarine;
+ }
+ .btn:hover {
+    font-size: 15px;
+    font-weight: bold;
+    padding: 7px;
+    cursor: red;
+    background-color: chocolate;
+    transition: all 0.3;
+
+ }
